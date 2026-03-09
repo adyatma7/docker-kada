@@ -8,7 +8,7 @@ CORS(app)
 def hello_world():
     return 'Hello world'
 
-@app.route('/analisa-data')
+@app.route('/analisa-yuwan')
 def analisa_data():
     return 'Ini adalah hasil analisa data oleh Yuwan'
 
