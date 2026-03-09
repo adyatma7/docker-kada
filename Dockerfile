@@ -1,7 +1,7 @@
 FROM python:3.14.0-slim
-COPY . app.py
 WORKDIR /app
-RUN pip install flask
-RUN chmod +x /app/app.py
+COPY . .
+COPY app.py .
+RUN pip install --no-cache-dir -r requirements.txt
 EXPOSE 5000
 CMD ["python", "app.py"]
